@@ -1,0 +1,15 @@
+D:\MU\.Net_Code\EmployeePayrollSystem\bin\Debug\EmployeePayrollSystem.exe.config
+D:\MU\.Net_Code\EmployeePayrollSystem\bin\Debug\EmployeePayrollSystem.exe
+D:\MU\.Net_Code\EmployeePayrollSystem\bin\Debug\EmployeePayrollSystem.pdb
+D:\MU\.Net_Code\EmployeePayrollSystem\obj\Debug\EmployeePayrollSystem.csproj.AssemblyReference.cache
+D:\MU\.Net_Code\EmployeePayrollSystem\obj\Debug\EmployeePayrollSystem.csproj.CoreCompileInputs.cache
+D:\MU\.Net_Code\EmployeePayrollSystem\obj\Debug\EmployeePayrollSystem.exe
+D:\MU\.Net_Code\EmployeePayrollSystem\obj\Debug\EmployeePayrollSystem.pdb
+D:\MU\.Net_Code\EmployeePayrollSystem\obj\Debug\EmployeePayrollSystem.exe.config
+C:\Users\ASUS\OneDrive\Attachments\Desktop\0.SEM-5\.NET\lab\EmployeePayrollSystem\bin\Debug\EmployeePayrollSystem.exe.config
+C:\Users\ASUS\OneDrive\Attachments\Desktop\0.SEM-5\.NET\lab\EmployeePayrollSystem\bin\Debug\EmployeePayrollSystem.exe
+C:\Users\ASUS\OneDrive\Attachments\Desktop\0.SEM-5\.NET\lab\EmployeePayrollSystem\bin\Debug\EmployeePayrollSystem.pdb
+C:\Users\ASUS\OneDrive\Attachments\Desktop\0.SEM-5\.NET\lab\EmployeePayrollSystem\obj\Debug\EmployeePayrollSystem.csproj.AssemblyReference.cache
+C:\Users\ASUS\OneDrive\Attachments\Desktop\0.SEM-5\.NET\lab\EmployeePayrollSystem\obj\Debug\EmployeePayrollSystem.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\OneDrive\Attachments\Desktop\0.SEM-5\.NET\lab\EmployeePayrollSystem\obj\Debug\EmployeePayrollSystem.exe
+C:\Users\ASUS\OneDrive\Attachments\Desktop\0.SEM-5\.NET\lab\EmployeePayrollSystem\obj\Debug\EmployeePayrollSystem.pdb
